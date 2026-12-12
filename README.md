@@ -4,7 +4,15 @@
 
 **16 open-source ChatGPT skills for blog writing, research, fact-checking and SEO.** Turn notes into a brief, draft an article with citations, or check an existing post against its sources. Writers and editors can start with one skill and a sample paragraph.
 
-[Before and after](docs/CHATGPT-EXAMPLES.md) · [Install a skill](#how-to-use-blog-skills-in-chatgpt) · [Browse all 16 skills](#all-16-chatgpt-skills) · [Try a fact-check](#try-one-fact-check) · [Latest release](https://github.com/skillsbysanjay/blog-skills/releases/latest) · [Compatibility](docs/CHATGPT-COMPATIBILITY.md)
+[Watch the demo](#watch-blog-edit-fact-check-a-claim) · [Before and after](docs/CHATGPT-EXAMPLES.md) · [Install a skill](#how-to-use-blog-skills-in-chatgpt) · [Browse all 16 skills](#all-16-chatgpt-skills) · [Try a fact-check](#try-one-fact-check) · [Latest release](https://github.com/skillsbysanjay/blog-skills/releases/latest) · [Compatibility](docs/CHATGPT-COMPATIBILITY.md)
+
+## Watch blog-edit fact-check a claim
+
+The draft says **five jobs**. The release notes say **at most three**. Watch the editor trace the discrepancy to the source and rewrite the sentence.
+
+![Animated replay of selecting blog edit in ChatGPT, checking a fictional five-job claim against the Limits section and correcting it to three jobs per workspace.](blog-edit-demo.gif)
+
+*22-second animated replay of a real ChatGPT run with fictional data. The interface is illustrated and the timing is illustrative.* [Read the prompt and response](#try-one-fact-check)
 
 ## How to use Blog Skills in ChatGPT
 
@@ -18,13 +26,19 @@ Choose one of these routes. The examples below need no Python installation or se
 
 ## Try one fact-check
 
-Paste this fictional example into a new chat with the editor selected.
+With the skill installed, type `@blog` in a new chat, select **blog edit** and paste the fictional example from the demo.
 
 > Draft — “Pathline v2 runs five jobs at once.”  
 > Release notes, Limits — “A workspace runs at most three concurrent jobs. New jobs wait until a slot opens.”  
 > Check the claim using only this source. Give the verdict, the source location and a corrected sentence.
 
-**Expected result** — Contradicted. The release notes under **Limits** say the workspace runs up to three jobs at a time. Additional jobs wait for a slot.
+**ChatGPT’s response with blog-edit selected**
+
+> **Verdict** — Contradicted. The supplied excerpt caps concurrency at three jobs per workspace.
+>
+> **Source location** — Release notes, “Limits” section.
+>
+> **Corrected sentence** — In Pathline v2, each workspace runs at most three jobs at once, and additional jobs wait until a slot opens.
 
 ## Before and after
 
