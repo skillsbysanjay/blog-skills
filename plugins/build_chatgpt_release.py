@@ -59,7 +59,7 @@ def read_checked(relative: str) -> bytes:
 
 
 def source_entries(version: str) -> dict[str, bytes]:
-    paths = {BUILD, PROJECT_TEMPLATE, "LICENSE", "NOTICE", ".gitignore", ".gitattributes",
+    paths = {BUILD, PROJECT_TEMPLATE, "banner.png", "LICENSE", "NOTICE", ".gitignore", ".gitattributes",
              "README.chatgpt.md", ".agents/plugins/marketplace.json", "plugins/skill_assets.py",
              "plugins/validate_chatgpt_release.py", "plugins/review_inputs.py",
              "server/Dockerfile", "server/Dockerfile.dockerignore", "server/requirements.txt",

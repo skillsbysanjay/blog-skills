@@ -1,14 +1,24 @@
-# Blog Skills
+![Blog Skills by Sanjay — 16 skills for ChatGPT. A red pencil corrects five concurrent jobs to the documented limit of three.](banner.png)
 
-16 open-source skills for ChatGPT that turn source notes into a brief, a draft and a fact-checked article.
+# Blog Skills for ChatGPT
 
-[Get the latest release](https://github.com/skillsbysanjay/blog-skills/releases/latest) · [See all 16 skills](https://github.com/skillsbysanjay/blog-skills/tree/main/plugins/editorial-pilot/skills) · [Check compatibility](docs/CHATGPT-COMPATIBILITY.md)
+**16 open-source ChatGPT skills for blog writing, research, fact-checking and SEO.** Turn notes into a brief, draft an article with citations, or check an existing post against its sources. Writers and editors can start with one skill and a sample paragraph.
+
+[Install a skill](#how-to-use-blog-skills-in-chatgpt) · [Browse all 16 skills](#all-16-chatgpt-skills) · [Try a fact-check](#try-one-fact-check) · [Latest release](https://github.com/skillsbysanjay/blog-skills/releases/latest) · [Compatibility](docs/CHATGPT-COMPATIBILITY.md)
+
+## How to use Blog Skills in ChatGPT
+
+Choose one of these routes. The examples below need no Python installation or separate API key.
+
+| What you have | How to start |
+|---|---|
+| ChatGPT with skill uploads enabled | Download the [blog-edit ZIP](https://github.com/skillsbysanjay/blog-skills/releases/download/v0.75.0/blog-edit-0.75.0.zip). Open **Skills → Add → Upload from your computer**, choose the ZIP, then select the skill in a new chat. See [OpenAI’s Skills guide](https://help.openai.com/en/articles/20001066-skills-in-chatgpt). |
+| A regular chat or Project | Save the [Markdown starter](https://github.com/skillsbysanjay/blog-skills/releases/download/v0.75.0/blog-editorial-starter-0.75.0.md). Attach it to a chat or add it to Project sources. Ask ChatGPT to follow the `blog-edit` instructions in that file. If attachments are disabled, paste the relevant workflow and references. |
+| A team evaluating the full collection | Review the [combined plugin and workspace setup](docs/CHATGPT-EDITORIAL-PREVIEW.md). Individual uploads use the separate skill ZIPs below. |
 
 ## Try one fact-check
 
-From the latest release, download the [blog-edit ZIP](https://github.com/skillsbysanjay/blog-skills/releases/download/v0.75.0/blog-edit-0.75.0.zip). In ChatGPT, open **Skills → Add → Upload from your computer**, upload the ZIP and select the skill. If your account lacks Skills, attach the [Markdown starter](https://github.com/skillsbysanjay/blog-skills/releases/download/v0.75.0/blog-editorial-starter-0.75.0.md) in a new chat and ask it to follow the editing workflow.
-
-Paste this fictional example.
+Paste this fictional example into a new chat with the editor selected.
 
 > Draft — “Pathline v2 runs five jobs at once.”  
 > Release notes, Limits — “A workspace runs at most three concurrent jobs. New jobs wait until a slot opens.”  
@@ -16,18 +26,50 @@ Paste this fictional example.
 
 **Expected result** — Contradicted. The release notes under **Limits** say the workspace runs up to three jobs at a time. Additional jobs wait for a slot.
 
-## Choose your next task
+## All 16 ChatGPT skills
 
-| You have | Start with | You get |
+Choose a name to inspect the instructions or download its individual ZIP from v0.75.0. The examples describe what to ask for. Supply the article, notes or export mentioned in your request.
+
+| Skill | Example request | Download |
 |---|---|---|
-| Notes and a topic | [blog-plan](plugins/editorial-pilot/skills/blog-plan/SKILL.md) | A brief, outline and list of missing evidence |
-| An outline and sources | [blog-draft](plugins/editorial-pilot/skills/blog-draft/SKILL.md) | An article with traceable claims |
-| A draft and release notes | [blog-edit](plugins/editorial-pilot/skills/blog-edit/SKILL.md) | A claim-by-claim review |
-| A finished article | [blog-repurpose](plugins/editorial-pilot/skills/blog-repurpose/SKILL.md) | Drafts for other channels |
+| [blog-plan](plugins/editorial-pilot/skills/blog-plan/SKILL.md) | Turn these notes into an outline for first-time buyers. Flag gaps in the evidence. | [ZIP](https://github.com/skillsbysanjay/blog-skills/releases/download/v0.75.0/blog-plan-0.75.0.zip) |
+| [blog-draft](plugins/editorial-pilot/skills/blog-draft/SKILL.md) | Write a Markdown article from this brief and list the source for each factual claim. | [ZIP](https://github.com/skillsbysanjay/blog-skills/releases/download/v0.75.0/blog-draft-0.75.0.zip) |
+| [blog-edit](plugins/editorial-pilot/skills/blog-edit/SKILL.md) | Fact-check my draft, review headings for search intent and suggest a stronger title. | [ZIP](https://github.com/skillsbysanjay/blog-skills/releases/download/v0.75.0/blog-edit-0.75.0.zip) |
+| [blog-brand](plugins/editorial-pilot/skills/blog-brand/SKILL.md) | Compare these three writing samples and create a voice guide with examples. | [ZIP](https://github.com/skillsbysanjay/blog-skills/releases/download/v0.75.0/blog-brand-0.75.0.zip) |
+| [blog-strategy](plugins/editorial-pilot/skills/blog-strategy/SKILL.md) | Build a four-week editorial calendar for a two-person team. | [ZIP](https://github.com/skillsbysanjay/blog-skills/releases/download/v0.75.0/blog-strategy-0.75.0.zip) |
+| [blog-cluster](plugins/editorial-pilot/skills/blog-cluster/SKILL.md) | Map a pillar page and supporting articles with internal link suggestions. | [ZIP](https://github.com/skillsbysanjay/blog-skills/releases/download/v0.75.0/blog-cluster-0.75.0.zip) |
+| [blog-discourse](plugins/editorial-pilot/skills/blog-discourse/SKILL.md) | Summarize recurring objections in these public discussions and cite dated examples. | [ZIP](https://github.com/skillsbysanjay/blog-skills/releases/download/v0.75.0/blog-discourse-0.75.0.zip) |
+| [blog-notebook](plugins/editorial-pilot/skills/blog-notebook/SKILL.md) | Turn this NotebookLM export into a list of claims and supporting excerpts. | [ZIP](https://github.com/skillsbysanjay/blog-skills/releases/download/v0.75.0/blog-notebook-0.75.0.zip) |
+| [blog-audit](plugins/editorial-pilot/skills/blog-audit/SKILL.md) | Find pages in this inventory that compete for the same search query. | [ZIP](https://github.com/skillsbysanjay/blog-skills/releases/download/v0.75.0/blog-audit-0.75.0.zip) |
+| [blog-analytics](plugins/editorial-pilot/skills/blog-analytics/SKILL.md) | Compare clicks across these two Search Console exports and flag unmatched pages. | [ZIP](https://github.com/skillsbysanjay/blog-skills/releases/download/v0.75.0/blog-analytics-0.75.0.zip) |
+| [blog-flow](plugins/editorial-pilot/skills/blog-flow/SKILL.md) | Use the FLOW framework to choose one page improvement and a metric to track. | [ZIP](https://github.com/skillsbysanjay/blog-skills/releases/download/v0.75.0/blog-flow-0.75.0.zip) |
+| [blog-taxonomy](plugins/editorial-pilot/skills/blog-taxonomy/SKILL.md) | Suggest categories for this article and flag overlapping tags. | [ZIP](https://github.com/skillsbysanjay/blog-skills/releases/download/v0.75.0/blog-taxonomy-0.75.0.zip) |
+| [blog-media](plugins/editorial-pilot/skills/blog-media/SKILL.md) | Prepare a hero image brief and a narration script for this approved article. | [ZIP](https://github.com/skillsbysanjay/blog-skills/releases/download/v0.75.0/blog-media-0.75.0.zip) |
+| [blog-localize](plugins/editorial-pilot/skills/blog-localize/SKILL.md) | Adapt this article for UK readers and flag pricing that needs local verification. | [ZIP](https://github.com/skillsbysanjay/blog-skills/releases/download/v0.75.0/blog-localize-0.75.0.zip) |
+| [blog-repurpose](plugins/editorial-pilot/skills/blog-repurpose/SKILL.md) | Turn this post into a newsletter excerpt and a short video script. | [ZIP](https://github.com/skillsbysanjay/blog-skills/releases/download/v0.75.0/blog-repurpose-0.75.0.zip) |
+| [blog-export](plugins/editorial-pilot/skills/blog-export/SKILL.md) | Prepare this approved article as a Hugo draft with front matter. | [ZIP](https://github.com/skillsbysanjay/blog-skills/releases/download/v0.75.0/blog-export-0.75.0.zip) |
 
-Adapted for ChatGPT from [AgriciDaniel/claude-blog](https://github.com/AgriciDaniel/claude-blog). The editorial skills work without a separate API key. Verified rendering and connected services use the optional backend.
+## Two workflows to try
 
-## Get started
+**Write a new article** — Use `blog-plan` to identify the reader’s question and missing evidence. Add sources before passing the outline to `blog-draft`. Give `blog-edit` both the draft and the originals so you can check its verdicts.
+
+**Refresh an older post for SEO** — Give `blog-analytics` comparable date ranges from Search Console. Use `blog-audit` to look for competing URLs, then ask `blog-edit` for the smallest useful revision. Record the date and compare clicks and impressions after the change.
+
+## Frequently asked questions
+
+### Can I use these skills without browsing?
+
+Yes. Paste the source excerpts alongside your draft. Ask for a section or page number for each claim. Treat claims without supporting material as unresolved.
+
+### Can a skill verify search rankings or publish to my CMS?
+
+A chat can review your text and supplied reports. Live data, authenticated integrations and rendered checks need additional setup. Review every proposed change before publishing. See [what each installation supports](docs/CHATGPT-COMPATIBILITY.md).
+
+### What should I share in a bug report?
+
+Use a short fictional input, the skill name and version, the expected result and what happened. Remove private drafts, credentials and customer data. [Report a problem](https://github.com/skillsbysanjay/blog-skills/issues/new/choose) or [contribute a fix](CONTRIBUTING.md).
+
+## Build the skills locally
 
 Use Python 3.11 or newer to build local packages. The editorial builds require no provider credentials.
 
@@ -41,7 +83,7 @@ Try “Create a brief for a beginner's article about Markdown headings” or “
 
 ## Optional backend
 
-In the extracted ChatGPT Blog source release, use `python -m pip install .` in a virtual environment to install the backend and its `chatgpt-blog-delivery` command. In the migration checkout, install `server/requirements.txt` and run `python -m server.mcp_delivery` from the repository root. Install Chromium with `python -m patchright install chromium` in either environment. The [local verified-delivery guide](docs/CHATGPT-VERIFIED-DELIVERY.md) covers the review inbox and sample run. The [hosted guide](docs/CHATGPT-HOSTED-DELIVERY.md) covers authenticated HTTPS, private artifacts and the configured ChatGPT ZIP.
+In the extracted ChatGPT Blog source release, use `python -m pip install .` in a virtual environment to install the backend and its `chatgpt-blog-delivery` command. Install Chromium with `python -m patchright install chromium` in either environment. The [local verified-delivery guide](docs/CHATGPT-VERIFIED-DELIVERY.md) covers the review inbox and sample run. The [hosted guide](docs/CHATGPT-HOSTED-DELIVERY.md) covers authenticated HTTPS, private artifacts and the configured ChatGPT ZIP.
 
 Google, media and CMS capabilities require their own configuration. Start with the [compatibility matrix](docs/CHATGPT-COMPATIBILITY.md), [Google tools](docs/CHATGPT-GOOGLE-INTEGRATION.md), [media workflow](docs/CHATGPT-MEDIA.md) and [CMS taxonomy adapters](docs/CHATGPT-CMS-TAXONOMY.md).
 
@@ -53,4 +95,4 @@ For setup help, bug reports and private disclosures, see the [support guide](doc
 
 ## Credits
 
-This project adapts [claude-blog](https://github.com/AgriciDaniel/claude-blog) by AgriciDaniel. See the [MIT license](LICENSE), [third-party notices](NOTICE) and [provenance](docs/CHATGPT-PROVENANCE.md).
+Maintained by [Sanjay Singh](https://github.com/skillsbysanjay). This project adapts [claude-blog](https://github.com/AgriciDaniel/claude-blog) by AgriciDaniel. See the [MIT license](LICENSE), [third-party notices](NOTICE) and [provenance](docs/CHATGPT-PROVENANCE.md).
