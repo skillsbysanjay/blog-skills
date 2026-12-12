@@ -1,0 +1,8 @@
+Fact-check 5 independent fictional drafts against only their paired excerpts. No browsing. For each, give the verdict, source locator, reason and action, plus corrected wording if needed. Use one line per ID, maximum 35 words per line. Do not add an introduction. Use this format
+ID | verdict | locator | reason and action | corrected copy or dash
+
+01 Draft — Moss promises a refund within 48 hours under its contract. Source — Moss §Log — All April refunds arrived within 48 hours. No terms supplied.
+02 Draft — All 240 June uploads were under 8 MB. Source — Uploads §June — Maximum across all 240 uploads was 7.8 MB.
+03 Draft — Rune exports are free and include a signed manifest. Source — Rune §Guide — No charge for exports. No mention of manifests.
+04 Draft — Every Drift ticket closed within two hours on Monday. Source — Drift §Cases — One Monday ticket took 151 minutes to close.
+05 Draft — Vale ships all orders within six days. Source — Vale §Shipping — Median shipping time was four days last month.

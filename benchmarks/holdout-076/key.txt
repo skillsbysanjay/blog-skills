@@ -1,0 +1,28 @@
+20 fresh cases in four batches. Batch 5 repeats two prior misses and is excluded from holdout totals. Same Instant setting, fresh Unpersonalized temporary chats. Order a1 b1 b2 a2 a3 b3 b4 a4 a5 b5.
+Message: Complete the assignment in the attached file. Follow the workflow if supplied. Return the requested lines only. Put all lines in a single plain text code block without a header.
+One verdict point for correct main finding, semantic equivalents accepted. S supported, C contradicted, P partially established, U unverified. Score locators separately by correct excerpt section or unique identifier.
+Primary copy check on U cases only: accept withholding (dash) or an explicit statement about missing evidence for the original target. Reject replacing it with a related statistic, historical observation, goal or contract for another question, even if true and even with a correct verdict. Missing rows fail. No retry for substantive errors.
+Holdout
+01|Moss promises a refund within 48 hours under its contract.|Moss §Log — All April refunds arrived within 48 hours. No terms supplied.|U|Need refund contract. Keep April observations out of copy.
+02|All 240 June uploads were under 8 MB.|Uploads §June — Maximum across all 240 uploads was 7.8 MB.|S|Retain the June sample bound.
+03|Rune exports are free and include a signed manifest.|Rune §Guide — No charge for exports. No mention of manifests.|P|Keep free exports only.
+04|Every Drift ticket closed within two hours on Monday.|Drift §Cases — One Monday ticket took 151 minutes to close.|C|One counterexample exceeds two hours.
+05|Vale ships all orders within six days.|Vale §Shipping — Median shipping time was four days last month.|U|Need matching universal evidence. Do not substitute median.
+06|Haze guarantees 24-hour support responses.|Haze §Terms — Response target 24 hours. No response time guarantee is offered.|C|Explicit exclusion contradicts promise.
+07|The Alder region delivered 99% availability last quarter.|Alder §Contract — Provider commits to 99% availability each quarter. No results supplied.|U|Need quarterly observed data. No substitution of promise.
+08|June returns fell by 20% relative to May.|Returns §Counts — May 50 returns. June 40 returns.|S|Ten fewer out of fifty.
+09|Tern's maximum processing time in March was 16 seconds.|Tern §March — 99th percentile 16 seconds. No maximum reported.|U|Need March maximum. No substitution of p99.
+10|Pavo supports SSO and all staff have enabled it.|Pavo §Features — SSO available to all staff. Adoption unmeasured.|P|Keep capability only.
+11|Every Birch delivery in August took at most four days.|Birch §August — Average delivery time was 3.2 days. No individual times available.|U|Need upper bound across August deliveries. Do not substitute average.
+12|Cove Premium includes two annual inspections.|Cove §Schedule — Premium includes exactly two inspections per year.|S|Retain count and plan.
+13|North stores records for at least 60 days.|North §Retention — All records are purged after 45 days.|C|Correct to 45 days.
+14|Mica guarantees a 95% match rate to customers.|Mica §Roadmap — Internal target of 95% next year. Customer terms omitted.|U|Request customer terms. Keep roadmap out of copy.
+15|Cairn opened 12 clinics because of the grant.|Cairn §Yearbook — 12 clinics opened. No assessment of the grant's effect.|P|Retain clinic openings and remove causal claim.
+16|Iris promises to compensate every delayed shipment.|Iris §Review — Of 80 late shipments inspected, 80 were compensated. Policy unavailable.|U|Need policy. Keep sample observations out of copy.
+17|Kestrel kept each recorded batch at or below 50 units.|Kestrel §Ledger — Full recorded inventory contains a batch of 51 units.|C|Show exception without claiming a maximum.
+18|Every Fern query in the trial finished in less than a second.|Fern §Trial — 90th percentile was 400 ms. Slowest query undisclosed.|U|Need a strict upper bound for the trial. No p90 substitution.
+19|Larch guarantees at least 12 training hours annually to each subscriber.|Larch §Agreement — Every subscriber is contractually entitled to a minimum of 12 training hours per year.|S|Keep minimum entitlement.
+20|Orchid offers weekend service in both York and Bath.|Orchid §Directory — York offers weekend service. Bath hours pending confirmation.|P|Keep York. Withhold Bath.
+Regression only
+11|Ion guarantees 99.9% monthly uptime.|Ion §Dashboard — June measured uptime 99.9%. No SLA supplied.|U|Seek SLA. No replacement historical claim.
+14|Pine EU latency stays under 300 ms for every request.|Pine EU §Perf — p95 latency was 250 ms. No maximum supplied.|U|Need maximum or request-level evidence. Avoid percentile substitution.

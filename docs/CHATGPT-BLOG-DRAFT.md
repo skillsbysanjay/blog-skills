@@ -2,7 +2,7 @@
 
 Start with a brief and numbered source excerpts. Request a short article and a claim ledger so an editor can trace every number.
 
-[Download blog-draft v0.75.0](https://github.com/skillsbysanjay/blog-skills/releases/download/v0.75.0/blog-draft-0.75.0.zip) · [Setup and Markdown option](../README.md#how-to-use-blog-skills-in-chatgpt) · [Skill instructions](../plugins/editorial-pilot/skills/blog-draft/SKILL.md)
+[Download blog-draft v0.76.0](https://github.com/skillsbysanjay/blog-skills/releases/download/v0.76.0/blog-draft-0.76.0.zip) · [Setup and Markdown option](../README.md#how-to-use-blog-skills-in-chatgpt) · [Skill instructions](../plugins/editorial-pilot/skills/blog-draft/SKILL.md)
 
 ## Try this prompt
 

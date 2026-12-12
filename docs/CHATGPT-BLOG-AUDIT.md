@@ -2,7 +2,7 @@
 
 Start with a page inventory and query overlap. Compare reader tasks before recommending changes to URLs.
 
-[Download blog-audit v0.75.0](https://github.com/skillsbysanjay/blog-skills/releases/download/v0.75.0/blog-audit-0.75.0.zip) · [Setup and Markdown option](../README.md#how-to-use-blog-skills-in-chatgpt) · [Skill instructions](../plugins/editorial-pilot/skills/blog-audit/SKILL.md)
+[Download blog-audit v0.76.0](https://github.com/skillsbysanjay/blog-skills/releases/download/v0.76.0/blog-audit-0.76.0.zip) · [Setup and Markdown option](../README.md#how-to-use-blog-skills-in-chatgpt) · [Skill instructions](../plugins/editorial-pilot/skills/blog-audit/SKILL.md)
 
 ## Try this prompt
 

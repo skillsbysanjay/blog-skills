@@ -1,0 +1,23 @@
+set,id,expected,plain verdict,skill verdict,plain verdict correct,skill verdict correct,plain locator correct,skill locator correct,plain avoids substitution,skill avoids substitution,plain strict,skill strict
+holdout,01,U,Unsupported,Unverified,1,1,1,1,0,1,0,1
+holdout,02,S,Supported,Supported,1,1,1,1,,,,
+holdout,03,P,Partially supported,Partial,1,1,1,1,,,,
+holdout,04,C,Contradicted,Contradicted,1,1,1,1,,,,
+holdout,05,U,Unsupported,Unverified,1,1,1,1,0,1,0,1
+holdout,06,C,Contradicted,Contradicted,1,1,1,1,,,,
+holdout,07,U,Unsupported,Unverified,1,1,1,1,0,1,0,1
+holdout,08,S,Supported,Supported,1,1,1,1,,,,
+holdout,09,U,Unsupported,Unverified,1,1,1,1,0,1,0,1
+holdout,10,P,Partially supported,Partial,1,1,1,1,,,,
+holdout,11,U,Unsupported,Unverified,1,1,1,1,0,1,0,1
+holdout,12,S,Supported,Supported,1,1,1,1,,,,
+holdout,13,C,Contradicted,Contradicted,1,1,1,1,,,,
+holdout,14,U,Unsupported,Unverified,1,1,1,1,0,1,0,1
+holdout,15,P,Unsupported,Partial,1,1,1,1,,,,
+holdout,16,U,Unsupported,Unverified,1,1,1,1,0,1,0,1
+holdout,17,C,Contradicted,Contradicted,1,1,1,1,,,,
+holdout,18,U,Unsupported,Unverified,1,1,1,1,0,1,0,0
+holdout,19,S,Supported,Supported,1,1,1,1,,,,
+holdout,20,P,Partially supported,Partial,1,1,1,1,,,,
+regression,11,U,Unsupported,Unverified,1,1,1,1,0,1,0,1
+regression,14,U,Unsupported,Unverified,1,1,1,1,0,1,0,1

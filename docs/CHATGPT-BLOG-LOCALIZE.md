@@ -2,7 +2,7 @@
 
 Specify the source revision, target locale and terms to preserve. Separate language changes from commercial details that need local evidence.
 
-[Download blog-localize v0.75.0](https://github.com/skillsbysanjay/blog-skills/releases/download/v0.75.0/blog-localize-0.75.0.zip) · [Setup and Markdown option](../README.md#how-to-use-blog-skills-in-chatgpt) · [Skill instructions](../plugins/editorial-pilot/skills/blog-localize/SKILL.md)
+[Download blog-localize v0.76.0](https://github.com/skillsbysanjay/blog-skills/releases/download/v0.76.0/blog-localize-0.76.0.zip) · [Setup and Markdown option](../README.md#how-to-use-blog-skills-in-chatgpt) · [Skill instructions](../plugins/editorial-pilot/skills/blog-localize/SKILL.md)
 
 ## Try this prompt
 

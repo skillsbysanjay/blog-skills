@@ -2,7 +2,7 @@
 
 Give a writer a clear assignment before drafting. A useful brief identifies the decision the reader needs to make and the evidence each section needs.
 
-[Download blog-plan v0.75.0](https://github.com/skillsbysanjay/blog-skills/releases/download/v0.75.0/blog-plan-0.75.0.zip) · [Setup and Markdown option](../README.md#how-to-use-blog-skills-in-chatgpt) · [Skill instructions](../plugins/editorial-pilot/skills/blog-plan/SKILL.md)
+[Download blog-plan v0.76.0](https://github.com/skillsbysanjay/blog-skills/releases/download/v0.76.0/blog-plan-0.76.0.zip) · [Setup and Markdown option](../README.md#how-to-use-blog-skills-in-chatgpt) · [Skill instructions](../plugins/editorial-pilot/skills/blog-plan/SKILL.md)
 
 ## Try this prompt
 

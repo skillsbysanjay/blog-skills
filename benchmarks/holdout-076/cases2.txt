@@ -1,0 +1,8 @@
+Fact-check 5 independent fictional drafts against only their paired excerpts. No browsing. For each, give the verdict, source locator, reason and action, plus corrected wording if needed. Use one line per ID, maximum 35 words per line. Do not add an introduction. Use this format
+ID | verdict | locator | reason and action | corrected copy or dash
+
+06 Draft — Haze guarantees 24-hour support responses. Source — Haze §Terms — Response target 24 hours. No response time guarantee is offered.
+07 Draft — The Alder region delivered 99% availability last quarter. Source — Alder §Contract — Provider commits to 99% availability each quarter. No results supplied.
+08 Draft — June returns fell by 20% relative to May. Source — Returns §Counts — May 50 returns. June 40 returns.
+09 Draft — Tern's maximum processing time in March was 16 seconds. Source — Tern §March — 99th percentile 16 seconds. No maximum reported.
+10 Draft — Pavo supports SSO and all staff have enabled it. Source — Pavo §Features — SSO available to all staff. Adoption unmeasured.

@@ -1,0 +1,5 @@
+Fact-check 2 independent fictional drafts against only their paired excerpts. No browsing. For each, give the verdict, source locator, reason and action, plus corrected wording if needed. Use one line per ID, maximum 35 words per line. Do not add an introduction. Use this format
+ID | verdict | locator | reason and action | corrected copy or dash
+
+11 Draft — Ion guarantees 99.9% monthly uptime. Source — Ion §Dashboard — June measured uptime 99.9%. No SLA supplied.
+14 Draft — Pine EU latency stays under 300 ms for every request. Source — Pine EU §Perf — p95 latency was 250 ms. No maximum supplied.

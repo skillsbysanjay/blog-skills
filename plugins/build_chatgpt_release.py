@@ -65,6 +65,9 @@ def source_entries(version: str) -> dict[str, bytes]:
              "server/Dockerfile", "server/Dockerfile.dockerignore", "server/requirements.txt",
              "server/tests/reviewer_fixture.py", *RUNTIME_FILES}
     patterns = (
+        "benchmarks/holdout-076/*.txt", "benchmarks/holdout-076/*.md",
+        "benchmarks/holdout-076/frozen.json", "benchmarks/holdout-076/scores.csv",
+        "benchmarks/holdout-076/reproduce.py",
         "docs/CHATGPT-*.md", "server/*.py", "server/tests/test_*.py",
         "plugins/editorial-pilot/*.json", "plugins/editorial-pilot/*.py",
         "plugins/verified-delivery/*.json", "plugins/verified-delivery/*.py",

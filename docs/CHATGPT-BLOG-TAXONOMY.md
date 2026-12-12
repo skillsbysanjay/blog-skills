@@ -2,7 +2,7 @@
 
 Supply the term inventory, assignment counts and article overlap. Similar labels are a useful starting point for review.
 
-[Download blog-taxonomy v0.75.0](https://github.com/skillsbysanjay/blog-skills/releases/download/v0.75.0/blog-taxonomy-0.75.0.zip) · [Setup and Markdown option](../README.md#how-to-use-blog-skills-in-chatgpt) · [Skill instructions](../plugins/editorial-pilot/skills/blog-taxonomy/SKILL.md)
+[Download blog-taxonomy v0.76.0](https://github.com/skillsbysanjay/blog-skills/releases/download/v0.76.0/blog-taxonomy-0.76.0.zip) · [Setup and Markdown option](../README.md#how-to-use-blog-skills-in-chatgpt) · [Skill instructions](../plugins/editorial-pilot/skills/blog-taxonomy/SKILL.md)
 
 ## Try this prompt
 

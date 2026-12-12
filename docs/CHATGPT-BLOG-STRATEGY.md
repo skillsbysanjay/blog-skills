@@ -2,7 +2,7 @@
 
 Give the calendar a date range, publishing days, capacity and dependencies. This makes a missed deadline visible before anyone commissions a draft.
 
-[Download blog-strategy v0.75.0](https://github.com/skillsbysanjay/blog-skills/releases/download/v0.75.0/blog-strategy-0.75.0.zip) · [Setup and Markdown option](../README.md#how-to-use-blog-skills-in-chatgpt) · [Skill instructions](../plugins/editorial-pilot/skills/blog-strategy/SKILL.md)
+[Download blog-strategy v0.76.0](https://github.com/skillsbysanjay/blog-skills/releases/download/v0.76.0/blog-strategy-0.76.0.zip) · [Setup and Markdown option](../README.md#how-to-use-blog-skills-in-chatgpt) · [Skill instructions](../plugins/editorial-pilot/skills/blog-strategy/SKILL.md)
 
 ## Try this prompt
 

@@ -14,14 +14,18 @@ The draft says **five jobs**. The release notes say **at most three**. Watch the
 
 *22-second animated replay of a real ChatGPT run with fictional data. The interface is illustrated and the timing is illustrative.* [Read the prompt and response](#try-one-fact-check)
 
+### What happened in 20 new fact-checks?
+
+Both conditions got all 20 substantive verdicts right. In eight cases the source could not resolve the claim. Plain ChatGPT suggested a related fact in all eight. The revised blog-edit Markdown workflow avoided that substitution in all eight, with one remaining wording issue at a strict time boundary. [Read the paired answers, scoring and limitations](benchmarks/holdout-076/README.md).
+
 ## How to use Blog Skills in ChatGPT
 
 Choose one of these routes. The examples below need no Python installation or separate API key.
 
 | What you have | How to start |
 |---|---|
-| ChatGPT with skill uploads enabled | Download the [blog-edit ZIP](https://github.com/skillsbysanjay/blog-skills/releases/download/v0.75.0/blog-edit-0.75.0.zip). Open **Skills → Add → Upload from your computer**, choose the ZIP, then select the skill in a new chat. See [OpenAI’s Skills guide](https://help.openai.com/en/articles/20001066-skills-in-chatgpt). |
-| A regular chat or Project | Save the [Markdown starter](https://github.com/skillsbysanjay/blog-skills/releases/download/v0.75.0/blog-editorial-starter-0.75.0.md). Attach it to a chat or add it to Project sources. Ask ChatGPT to follow the `blog-edit` instructions in that file. If attachments are disabled, paste the relevant workflow and references. |
+| ChatGPT with skill uploads enabled | Download the [blog-edit ZIP](https://github.com/skillsbysanjay/blog-skills/releases/download/v0.76.0/blog-edit-0.76.0.zip). Open **Skills → Add → Upload from your computer**, choose the ZIP, then select the skill in a new chat. See [OpenAI’s Skills guide](https://help.openai.com/en/articles/20001066-skills-in-chatgpt). |
+| A regular chat or Project | Save the [Markdown starter](https://github.com/skillsbysanjay/blog-skills/releases/download/v0.76.0/blog-editorial-starter-0.76.0.md). Attach it to a chat or add it to Project sources. Ask ChatGPT to follow the `blog-edit` instructions in that file. If attachments are disabled, paste the relevant workflow and references. |
 | A team evaluating the full collection | Review the [combined plugin and workspace setup](docs/CHATGPT-EDITORIAL-PREVIEW.md). Individual uploads use the separate skill ZIPs below. |
 
 ## Try one fact-check
@@ -51,26 +55,26 @@ With the skill installed, type `@blog` in a new chat, select **blog edit** and p
 
 ## All 16 ChatGPT skills
 
-Choose a skill name for a step-by-step guide, a copyable prompt, a worked example and the original skill instructions. The ZIP links download individual skills from v0.75.0.
+Choose a skill name for a step-by-step guide, a copyable prompt, a worked example and the original skill instructions. The ZIP links download individual skills from v0.76.0.
 
 | Skill | Example request | Download |
 |---|---|---|
-| [blog-plan](docs/CHATGPT-BLOG-PLAN.md) | Turn these notes into an outline for first-time buyers. Flag gaps in the evidence. | [ZIP](https://github.com/skillsbysanjay/blog-skills/releases/download/v0.75.0/blog-plan-0.75.0.zip) |
-| [blog-draft](docs/CHATGPT-BLOG-DRAFT.md) | Write a Markdown article from this brief and list the source for each factual claim. | [ZIP](https://github.com/skillsbysanjay/blog-skills/releases/download/v0.75.0/blog-draft-0.75.0.zip) |
-| [blog-edit](docs/CHATGPT-BLOG-EDIT.md) | Fact-check my draft, review headings for search intent and suggest a stronger title. | [ZIP](https://github.com/skillsbysanjay/blog-skills/releases/download/v0.75.0/blog-edit-0.75.0.zip) |
-| [blog-brand](docs/CHATGPT-BLOG-BRAND.md) | Compare these three writing samples and create a voice guide with examples. | [ZIP](https://github.com/skillsbysanjay/blog-skills/releases/download/v0.75.0/blog-brand-0.75.0.zip) |
-| [blog-strategy](docs/CHATGPT-BLOG-STRATEGY.md) | Build a four-week editorial calendar for a two-person team. | [ZIP](https://github.com/skillsbysanjay/blog-skills/releases/download/v0.75.0/blog-strategy-0.75.0.zip) |
-| [blog-cluster](docs/CHATGPT-BLOG-CLUSTER.md) | Map a pillar page and supporting articles with internal link suggestions. | [ZIP](https://github.com/skillsbysanjay/blog-skills/releases/download/v0.75.0/blog-cluster-0.75.0.zip) |
-| [blog-discourse](docs/CHATGPT-BLOG-DISCOURSE.md) | Summarize recurring objections in these public discussions and cite dated examples. | [ZIP](https://github.com/skillsbysanjay/blog-skills/releases/download/v0.75.0/blog-discourse-0.75.0.zip) |
-| [blog-notebook](docs/CHATGPT-BLOG-NOTEBOOK.md) | Turn this NotebookLM export into a list of claims and supporting excerpts. | [ZIP](https://github.com/skillsbysanjay/blog-skills/releases/download/v0.75.0/blog-notebook-0.75.0.zip) |
-| [blog-audit](docs/CHATGPT-BLOG-AUDIT.md) | Find pages in this inventory that compete for the same search query. | [ZIP](https://github.com/skillsbysanjay/blog-skills/releases/download/v0.75.0/blog-audit-0.75.0.zip) |
-| [blog-analytics](docs/CHATGPT-BLOG-ANALYTICS.md) | Compare clicks across these two Search Console exports and flag unmatched pages. | [ZIP](https://github.com/skillsbysanjay/blog-skills/releases/download/v0.75.0/blog-analytics-0.75.0.zip) |
-| [blog-flow](docs/CHATGPT-BLOG-FLOW.md) | Use the FLOW framework to choose one page improvement and a metric to track. | [ZIP](https://github.com/skillsbysanjay/blog-skills/releases/download/v0.75.0/blog-flow-0.75.0.zip) |
-| [blog-taxonomy](docs/CHATGPT-BLOG-TAXONOMY.md) | Suggest categories for this article and flag overlapping tags. | [ZIP](https://github.com/skillsbysanjay/blog-skills/releases/download/v0.75.0/blog-taxonomy-0.75.0.zip) |
-| [blog-media](docs/CHATGPT-BLOG-MEDIA.md) | Prepare a hero image brief and a narration script for this approved article. | [ZIP](https://github.com/skillsbysanjay/blog-skills/releases/download/v0.75.0/blog-media-0.75.0.zip) |
-| [blog-localize](docs/CHATGPT-BLOG-LOCALIZE.md) | Adapt this article for UK readers and flag pricing that needs local verification. | [ZIP](https://github.com/skillsbysanjay/blog-skills/releases/download/v0.75.0/blog-localize-0.75.0.zip) |
-| [blog-repurpose](docs/CHATGPT-BLOG-REPURPOSE.md) | Turn this post into a newsletter excerpt and a short video script. | [ZIP](https://github.com/skillsbysanjay/blog-skills/releases/download/v0.75.0/blog-repurpose-0.75.0.zip) |
-| [blog-export](docs/CHATGPT-BLOG-EXPORT.md) | Prepare this approved article as a Hugo draft with front matter. | [ZIP](https://github.com/skillsbysanjay/blog-skills/releases/download/v0.75.0/blog-export-0.75.0.zip) |
+| [blog-plan](docs/CHATGPT-BLOG-PLAN.md) | Turn these notes into an outline for first-time buyers. Flag gaps in the evidence. | [ZIP](https://github.com/skillsbysanjay/blog-skills/releases/download/v0.76.0/blog-plan-0.76.0.zip) |
+| [blog-draft](docs/CHATGPT-BLOG-DRAFT.md) | Write a Markdown article from this brief and list the source for each factual claim. | [ZIP](https://github.com/skillsbysanjay/blog-skills/releases/download/v0.76.0/blog-draft-0.76.0.zip) |
+| [blog-edit](docs/CHATGPT-BLOG-EDIT.md) | Fact-check my draft, review headings for search intent and suggest a stronger title. | [ZIP](https://github.com/skillsbysanjay/blog-skills/releases/download/v0.76.0/blog-edit-0.76.0.zip) |
+| [blog-brand](docs/CHATGPT-BLOG-BRAND.md) | Compare these three writing samples and create a voice guide with examples. | [ZIP](https://github.com/skillsbysanjay/blog-skills/releases/download/v0.76.0/blog-brand-0.76.0.zip) |
+| [blog-strategy](docs/CHATGPT-BLOG-STRATEGY.md) | Build a four-week editorial calendar for a two-person team. | [ZIP](https://github.com/skillsbysanjay/blog-skills/releases/download/v0.76.0/blog-strategy-0.76.0.zip) |
+| [blog-cluster](docs/CHATGPT-BLOG-CLUSTER.md) | Map a pillar page and supporting articles with internal link suggestions. | [ZIP](https://github.com/skillsbysanjay/blog-skills/releases/download/v0.76.0/blog-cluster-0.76.0.zip) |
+| [blog-discourse](docs/CHATGPT-BLOG-DISCOURSE.md) | Summarize recurring objections in these public discussions and cite dated examples. | [ZIP](https://github.com/skillsbysanjay/blog-skills/releases/download/v0.76.0/blog-discourse-0.76.0.zip) |
+| [blog-notebook](docs/CHATGPT-BLOG-NOTEBOOK.md) | Turn this NotebookLM export into a list of claims and supporting excerpts. | [ZIP](https://github.com/skillsbysanjay/blog-skills/releases/download/v0.76.0/blog-notebook-0.76.0.zip) |
+| [blog-audit](docs/CHATGPT-BLOG-AUDIT.md) | Find pages in this inventory that compete for the same search query. | [ZIP](https://github.com/skillsbysanjay/blog-skills/releases/download/v0.76.0/blog-audit-0.76.0.zip) |
+| [blog-analytics](docs/CHATGPT-BLOG-ANALYTICS.md) | Compare clicks across these two Search Console exports and flag unmatched pages. | [ZIP](https://github.com/skillsbysanjay/blog-skills/releases/download/v0.76.0/blog-analytics-0.76.0.zip) |
+| [blog-flow](docs/CHATGPT-BLOG-FLOW.md) | Use the FLOW framework to choose one page improvement and a metric to track. | [ZIP](https://github.com/skillsbysanjay/blog-skills/releases/download/v0.76.0/blog-flow-0.76.0.zip) |
+| [blog-taxonomy](docs/CHATGPT-BLOG-TAXONOMY.md) | Suggest categories for this article and flag overlapping tags. | [ZIP](https://github.com/skillsbysanjay/blog-skills/releases/download/v0.76.0/blog-taxonomy-0.76.0.zip) |
+| [blog-media](docs/CHATGPT-BLOG-MEDIA.md) | Prepare a hero image brief and a narration script for this approved article. | [ZIP](https://github.com/skillsbysanjay/blog-skills/releases/download/v0.76.0/blog-media-0.76.0.zip) |
+| [blog-localize](docs/CHATGPT-BLOG-LOCALIZE.md) | Adapt this article for UK readers and flag pricing that needs local verification. | [ZIP](https://github.com/skillsbysanjay/blog-skills/releases/download/v0.76.0/blog-localize-0.76.0.zip) |
+| [blog-repurpose](docs/CHATGPT-BLOG-REPURPOSE.md) | Turn this post into a newsletter excerpt and a short video script. | [ZIP](https://github.com/skillsbysanjay/blog-skills/releases/download/v0.76.0/blog-repurpose-0.76.0.zip) |
+| [blog-export](docs/CHATGPT-BLOG-EXPORT.md) | Prepare this approved article as a Hugo draft with front matter. | [ZIP](https://github.com/skillsbysanjay/blog-skills/releases/download/v0.76.0/blog-export-0.76.0.zip) |
 
 ## Two workflows to try
 

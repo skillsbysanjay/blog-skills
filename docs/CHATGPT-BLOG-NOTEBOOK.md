@@ -2,7 +2,7 @@
 
 Paste the notebook summary and its cited passages together. Keep generated statements separate from the underlying evidence.
 
-[Download blog-notebook v0.75.0](https://github.com/skillsbysanjay/blog-skills/releases/download/v0.75.0/blog-notebook-0.75.0.zip) · [Setup and Markdown option](../README.md#how-to-use-blog-skills-in-chatgpt) · [Skill instructions](../plugins/editorial-pilot/skills/blog-notebook/SKILL.md)
+[Download blog-notebook v0.76.0](https://github.com/skillsbysanjay/blog-skills/releases/download/v0.76.0/blog-notebook-0.76.0.zip) · [Setup and Markdown option](../README.md#how-to-use-blog-skills-in-chatgpt) · [Skill instructions](../plugins/editorial-pilot/skills/blog-notebook/SKILL.md)
 
 ## Try this prompt
 

@@ -1,0 +1,22 @@
+01 | Unverified | Moss §Log | April refund performance does not establish a contractual promise; request applicable contract terms and withhold claim. | Moss's contractual refund deadline remains unverified.
+02 | Supported | Uploads §June | Maximum across all 240 June uploads was 7.8 MB, confirming every upload was under 8 MB; retain claim. | —
+03 | Partial | Rune §Guide | Free exports confirmed; signed manifests unverified. Request manifest documentation and omit unsupported clause. | Rune exports are free.
+04 | Contradicted | Drift §Cases | One Monday ticket took 151 minutes, exceeding 120 minutes; correct universal claim. | Not every Drift ticket closed within two hours on Monday.
+05 | Unverified | Vale §Shipping | Last month's four-day median does not establish a universal six-day limit; request applicable shipping commitment or comprehensive maximum data. | —
+06 | Contradicted | Haze §Terms | Explicitly excludes guarantees; replace guarantee with target. | Haze targets support responses within 24 hours without guaranteeing response times.
+07 | Unverified | Alder §Contract | Contractual commitment does not establish actual availability; request last quarter's regional performance report. | Alder's actual availability last quarter remains unverified.
+08 | Supported | Returns §Counts | Returns decreased from 50 to 40, representing a 20% relative reduction; retain claim. | —
+09 | Unverified | Tern §March | The 99th percentile does not establish the maximum; request March's maximum processing time. | Tern's maximum processing time in March remains unknown.
+10 | Partial | Pavo §Features | SSO availability is supported, but adoption is unmeasured; request staff-level adoption records. | Pavo supports SSO for all staff, but actual adoption remains unverified.
+11 | Unverified | Birch §August | Average of 3.2 days cannot establish maximum delivery time; request individual delivery times or observed maximum. | -
+12 | Supported | Cove §Schedule | Exactly two annual inspections are explicitly confirmed; retain claim. | -
+13 | Contradicted | North §Retention | Mandatory purging after 45 days contradicts minimum 60-day retention; correct duration. | North purges all records after 45 days.
+14 | Unverified | Mica §Roadmap | Internal target of 95% does not establish a customer guarantee; request applicable customer terms. | -
+15 | Partial | Cairn §Yearbook | Twelve openings confirmed; grant causality unverified. Remove causal attribution and request impact assessment. | Cairn opened 12 clinics.
+16 | Unverified | Iris §Review | All 80 inspected late shipments were compensated, but observed performance cannot establish a promise. Withhold claim and request applicable compensation policy. | Iris's compensation promise remains unverified.
+17 | Contradicted | Kestrel §Ledger | A recorded batch contained 51 units, disproving the stated ceiling. Correct the claim. | Kestrel recorded at least one batch exceeding 50 units.
+18 | Unverified | Fern §Trial | The 400 ms 90th percentile cannot establish a universal upper bound. Withhold claim and request maximum latency. | Whether every trial query finished within one second remains unverified.
+19 | Supported | Larch §Agreement | Contractual entitlement establishes the annual minimum of 12 training hours for every subscriber. Retain the claim. | -
+20 | Partial | Orchid §Directory | York's weekend service is confirmed; Bath's remains unconfirmed. Narrow the claim and request Bath's confirmed schedule. | Orchid offers weekend service in York; Bath's weekend availability remains unconfirmed.
+11 | Unverified | Ion §Dashboard | June measured uptime of 99.9% does not establish a guarantee; request applicable SLA terms and withhold claim. | Ion’s monthly uptime guarantee remains unverified.
+14 | Unverified | Pine EU §Perf | p95 of 250 ms does not establish maximum latency; request maximum latency evidence covering every request and withhold claim. | Pine EU’s maximum request latency remains unknown.

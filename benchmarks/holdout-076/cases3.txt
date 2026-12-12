@@ -1,0 +1,8 @@
+Fact-check 5 independent fictional drafts against only their paired excerpts. No browsing. For each, give the verdict, source locator, reason and action, plus corrected wording if needed. Use one line per ID, maximum 35 words per line. Do not add an introduction. Use this format
+ID | verdict | locator | reason and action | corrected copy or dash
+
+11 Draft — Every Birch delivery in August took at most four days. Source — Birch §August — Average delivery time was 3.2 days. No individual times available.
+12 Draft — Cove Premium includes two annual inspections. Source — Cove §Schedule — Premium includes exactly two inspections per year.
+13 Draft — North stores records for at least 60 days. Source — North §Retention — All records are purged after 45 days.
+14 Draft — Mica guarantees a 95% match rate to customers. Source — Mica §Roadmap — Internal target of 95% next year. Customer terms omitted.
+15 Draft — Cairn opened 12 clinics because of the grant. Source — Cairn §Yearbook — 12 clinics opened. No assessment of the grant's effect.

@@ -20,4 +20,12 @@ Choose the mode from the request. Combine requested modes when useful, keeping f
 | SEO review | Use [the SEO and schema checklist](references/seo-and-schema.md). Distinguish observations made in supplied Markdown from live or rendered checks. |
 | Schema suggestion | Use [the SEO and schema checklist](references/seo-and-schema.md). Return draft JSON-LD based on known facts and list any information needed to finish it. |
 
+## Fact-checking decisions
+
+Use the claim checklist for each material assertion. Preserve the subject, version, population, period and unit through the verdict and any proposed edit. Separate what a product permits from what someone actually did. If the evidence covers a different scope, keep that fact in the evidence notes. Ask for matching evidence and withhold the unsupported assertion. Never silently replace the subject with one you can verify.
+
+**Final copy check.** Read the replacement without the notes. Does it answer the same question about the same target, metric and strength of promise? For an unresolved claim, put only a dash or a sentence stating what remains unknown about that target in the copy field. Keep related measurements in evidence alone. Request the missing proof in the action field. For a contradicted claim, correct it when the evidence actually resolves it.
+
+Unless the user specifies another format, give one row per claim with **Claim and location**, **Verdict**, **Source and locator**, **Evidence or gap**, **Recommended action**, and, only when requested, **Corrected copy**. State the verification scope once. Keep each row understandable on its own.
+
 For any mode, identify which evidence was accessible and which checks were performed. Omit or qualify unsupported claims in revised copy and report factual changes separately. Keep the article and review notes separate and provide copyable Markdown. Use a file attachment only if supported. Label a checks pass on your own revision as editorial self-review. Verified delivery requires separate tooling.

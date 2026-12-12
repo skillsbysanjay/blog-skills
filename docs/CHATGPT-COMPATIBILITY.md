@@ -1,6 +1,6 @@
 # ChatGPT migration compatibility
 
-This matrix tracks the working tree against the [migration plan](CHATGPT-REWRITE-PLAN.md). The current local editorial preview is 0.75.0. Explicit Work cases passed across all sixteen version 0.67.0 skills. Starter fallback cases passed in Chat with an attachment or pasted excerpt and in a private Project with a saved source. Repeated automatic routing and the hosted connection still need live runs. [Live results](CHATGPT-EDITORIAL-EVALS.md)
+This matrix tracks the working tree against the [migration plan](CHATGPT-REWRITE-PLAN.md). The current local editorial preview is 0.76.0. Explicit Work cases passed across all sixteen version 0.67.0 skills. Starter fallback cases passed in Chat with an attachment or pasted excerpt and in a private Project with a saved source. Repeated automatic routing and the hosted connection still need live runs. [Live results](CHATGPT-EDITORIAL-EVALS.md)
 
 | Upstream workflows | ChatGPT implementation | Verified coverage and outstanding proof |
 |---|---|---|

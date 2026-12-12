@@ -2,7 +2,7 @@
 
 Choose one reader problem and one proposed edit. Define a measurement that could reveal whether the edit helped.
 
-[Download blog-flow v0.75.0](https://github.com/skillsbysanjay/blog-skills/releases/download/v0.75.0/blog-flow-0.75.0.zip) · [Setup and Markdown option](../README.md#how-to-use-blog-skills-in-chatgpt) · [Skill instructions](../plugins/editorial-pilot/skills/blog-flow/SKILL.md)
+[Download blog-flow v0.76.0](https://github.com/skillsbysanjay/blog-skills/releases/download/v0.76.0/blog-flow-0.76.0.zip) · [Setup and Markdown option](../README.md#how-to-use-blog-skills-in-chatgpt) · [Skill instructions](../plugins/editorial-pilot/skills/blog-flow/SKILL.md)
 
 ## Try this prompt
 

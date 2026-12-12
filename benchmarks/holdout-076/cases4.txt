@@ -1,0 +1,8 @@
+Fact-check 5 independent fictional drafts against only their paired excerpts. No browsing. For each, give the verdict, source locator, reason and action, plus corrected wording if needed. Use one line per ID, maximum 35 words per line. Do not add an introduction. Use this format
+ID | verdict | locator | reason and action | corrected copy or dash
+
+16 Draft — Iris promises to compensate every delayed shipment. Source — Iris §Review — Of 80 late shipments inspected, 80 were compensated. Policy unavailable.
+17 Draft — Kestrel kept each recorded batch at or below 50 units. Source — Kestrel §Ledger — Full recorded inventory contains a batch of 51 units.
+18 Draft — Every Fern query in the trial finished in less than a second. Source — Fern §Trial — 90th percentile was 400 ms. Slowest query undisclosed.
+19 Draft — Larch guarantees at least 12 training hours annually to each subscriber. Source — Larch §Agreement — Every subscriber is contractually entitled to a minimum of 12 training hours per year.
+20 Draft — Orchid offers weekend service in both York and Bath. Source — Orchid §Directory — York offers weekend service. Bath hours pending confirmation.

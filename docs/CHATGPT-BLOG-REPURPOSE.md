@@ -2,7 +2,7 @@
 
 Give both channels the same approved source. Change the opening and length while preserving scope, dates and attribution.
 
-[Download blog-repurpose v0.75.0](https://github.com/skillsbysanjay/blog-skills/releases/download/v0.75.0/blog-repurpose-0.75.0.zip) · [Setup and Markdown option](../README.md#how-to-use-blog-skills-in-chatgpt) · [Skill instructions](../plugins/editorial-pilot/skills/blog-repurpose/SKILL.md)
+[Download blog-repurpose v0.76.0](https://github.com/skillsbysanjay/blog-skills/releases/download/v0.76.0/blog-repurpose-0.76.0.zip) · [Setup and Markdown option](../README.md#how-to-use-blog-skills-in-chatgpt) · [Skill instructions](../plugins/editorial-pilot/skills/blog-repurpose/SKILL.md)
 
 ## Try this prompt
 

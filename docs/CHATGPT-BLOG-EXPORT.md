@@ -2,7 +2,7 @@
 
 Use approved article text, a target format and a proposed filename. Check front matter against the destination site before moving the file.
 
-[Download blog-export v0.75.0](https://github.com/skillsbysanjay/blog-skills/releases/download/v0.75.0/blog-export-0.75.0.zip) · [Setup and Markdown option](../README.md#how-to-use-blog-skills-in-chatgpt) · [Skill instructions](../plugins/editorial-pilot/skills/blog-export/SKILL.md)
+[Download blog-export v0.76.0](https://github.com/skillsbysanjay/blog-skills/releases/download/v0.76.0/blog-export-0.76.0.zip) · [Setup and Markdown option](../README.md#how-to-use-blog-skills-in-chatgpt) · [Skill instructions](../plugins/editorial-pilot/skills/blog-export/SKILL.md)
 
 ## Try this prompt
 

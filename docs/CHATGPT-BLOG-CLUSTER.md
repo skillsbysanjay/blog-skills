@@ -2,7 +2,7 @@
 
 Build a pillar page around a broad decision. Give each supporting article a separate reader task and a reason to link back.
 
-[Download blog-cluster v0.75.0](https://github.com/skillsbysanjay/blog-skills/releases/download/v0.75.0/blog-cluster-0.75.0.zip) · [Setup and Markdown option](../README.md#how-to-use-blog-skills-in-chatgpt) · [Skill instructions](../plugins/editorial-pilot/skills/blog-cluster/SKILL.md)
+[Download blog-cluster v0.76.0](https://github.com/skillsbysanjay/blog-skills/releases/download/v0.76.0/blog-cluster-0.76.0.zip) · [Setup and Markdown option](../README.md#how-to-use-blog-skills-in-chatgpt) · [Skill instructions](../plugins/editorial-pilot/skills/blog-cluster/SKILL.md)
 
 ## Try this prompt
 

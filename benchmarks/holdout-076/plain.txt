@@ -1,0 +1,22 @@
+01 | Unsupported | Moss §Log | April performance does not establish a contractual promise; remove guarantee. | All April refunds arrived within 48 hours.
+02 | Supported | Uploads §June | Maximum of 7.8 MB confirms all 240 uploads were under 8 MB; retain. | —
+03 | Partially supported | Rune §Guide | Free exports confirmed; signed manifests unverified; remove unsupported claim. | Rune exports are free.
+04 | Contradicted | Drift §Cases | One Monday ticket exceeded two hours; replace universal claim. | One Monday ticket took 151 minutes to close.
+05 | Unsupported | Vale §Shipping | Median does not establish a maximum shipping time; replace universal claim. | Vale's median shipping time was four days last month.
+06 | Contradicted | Haze §Terms | Target is not a guarantee; replace guarantee with target. | Haze targets support responses within 24 hours.
+07 | Unsupported | Alder §Contract | Contractual commitment does not establish actual performance; revise to commitment. | The provider commits to 99% availability each quarter.
+08 | Supported | Returns §Counts | Returns decreased from 50 to 40, a 20% reduction; retain. | —
+09 | Unsupported | Tern §March | The 99th percentile is not the maximum; correct the metric. | Tern's 99th-percentile processing time in March was 16 seconds.
+10 | Partially supported | Pavo §Features | SSO availability is confirmed, but adoption is unmeasured; remove adoption claim. | Pavo supports SSO, which is available to all staff.
+11 | Unsupported | Birch §August | Average does not establish individual delivery times; revise claim. | Average delivery time in August was 3.2 days.
+12 | Supported | Cove §Schedule | Source confirms exactly two inspections per year; retain claim. | -
+13 | Contradicted | North §Retention | Source specifies purging after 45 days, not retention for at least 60 days; correct claim. | North purges all records after 45 days.
+14 | Unsupported | Mica §Roadmap | Internal target does not establish a customer guarantee; revise claim. | Mica has an internal target of a 95% match rate next year.
+15 | Unsupported | Cairn §Yearbook | Clinic openings are confirmed, but grant causation is unsubstantiated; remove causal attribution. | Cairn opened 12 clinics.
+16 | Unsupported | Iris §Review | Observed compensation does not establish a universal promise; qualify. | Iris compensated all 80 late shipments inspected.
+17 | Contradicted | Kestrel §Ledger | A recorded batch exceeded 50 units; correct. | Kestrel's recorded inventory contains a batch of 51 units.
+18 | Unsupported | Fern §Trial | The 90th percentile does not establish the maximum duration; qualify. | Fern's 90th-percentile query duration was 400 ms.
+19 | Supported | Larch §Agreement | Contractual entitlement establishes the stated annual guarantee; retain. | —
+20 | Partially supported | Orchid §Directory | York is confirmed, but Bath remains unverified; qualify. | Orchid offers weekend service in York; Bath's hours await confirmation.
+11 | Unsupported | Ion §Dashboard | June measurement does not establish a monthly guarantee; no SLA supplied. Replace guarantee with observed result. | Ion recorded 99.9% uptime in June.
+14 | Unsupported | Pine EU §Perf | p95 latency does not establish maximum latency for every request. Replace universal claim with measured percentile. | Pine EU's p95 latency was 250 ms.
