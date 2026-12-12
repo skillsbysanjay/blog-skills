@@ -1,0 +1,101 @@
+{
+  "checked_on": "2026-12-12",
+  "services": {
+    "search-console": {
+      "name": "Search Console Search Analytics",
+      "published_limits": [
+        {"scope": "site", "window": "minute", "unit": "queries", "limit": 1200},
+        {"scope": "user", "window": "minute", "unit": "queries", "limit": 1200},
+        {"scope": "project", "window": "minute", "unit": "queries", "limit": 40000},
+        {"scope": "project", "window": "day", "unit": "queries", "limit": 30000000}
+      ],
+      "note": "Separate short- and long-term load quotas also apply to query complexity.",
+      "source": "https://developers.google.com/webmaster-tools/limits#search_analytics"
+    },
+    "url-inspection": {
+      "name": "Search Console URL Inspection",
+      "published_limits": [
+        {"scope": "site", "window": "minute", "unit": "queries", "limit": 600},
+        {"scope": "site", "window": "day", "unit": "queries", "limit": 2000},
+        {"scope": "project", "window": "minute", "unit": "queries", "limit": 15000},
+        {"scope": "project", "window": "day", "unit": "queries", "limit": 10000000}
+      ],
+      "source": "https://developers.google.com/webmaster-tools/limits#url_inspection"
+    },
+    "ga4": {
+      "name": "GA4 Data API Core reports",
+      "published_limits": [
+        {"scope": "property", "window": "day", "unit": "Core tokens", "standard": 200000, "analytics_360": 2000000},
+        {"scope": "property", "window": "hour", "unit": "Core tokens", "standard": 40000, "analytics_360": 400000},
+        {"scope": "project per property", "window": "hour", "unit": "Core tokens", "standard": 14000, "analytics_360": 140000},
+        {"scope": "property", "window": "concurrent", "unit": "Core requests", "standard": 10, "analytics_360": 50},
+        {"scope": "project per property", "window": "hour", "unit": "Core server errors", "standard": 10, "analytics_360": 50},
+        {"scope": "property", "window": "hour", "unit": "potentially thresholded requests", "limit": 120}
+      ],
+      "note": "Token cost varies by report. A supplied runReport response can carry the counters returned for its Core request.",
+      "source": "https://developers.google.com/analytics/devguides/reporting/data/v1/quotas"
+    },
+    "pagespeed": {
+      "name": "PageSpeed Insights API",
+      "published_limits": [],
+      "note": "Check the authorized project's effective limits in Google Cloud Console.",
+      "source": "https://developers.google.com/speed/docs/insights/v5/get-started",
+      "quota_console": "https://console.cloud.google.com/apis/api/pagespeedonline.googleapis.com/quotas"
+    },
+    "crux": {
+      "name": "CrUX and CrUX History APIs",
+      "published_limits": [
+        {"scope": "project, shared by both APIs", "window": "minute", "unit": "queries", "limit": 150}
+      ],
+      "source": "https://developer.chrome.com/docs/crux/history-api/#rate-limits"
+    },
+    "youtube": {
+      "name": "YouTube Data API search.list",
+      "published_limits": [
+        {"scope": "project search.list bucket", "window": "day", "unit": "calls", "limit": 100, "default": true}
+      ],
+      "note": "One call spends one unit of the separate search bucket. Another results page is another call.",
+      "source": "https://developers.google.com/youtube/data/determine_quota_cost"
+    },
+    "natural-language": {
+      "name": "Cloud Natural Language API",
+      "published_limits": [
+        {"scope": "project", "window": "minute", "unit": "requests", "limit": 600},
+        {"scope": "project", "window": "day", "unit": "requests", "limit": 800000}
+      ],
+      "note": "Rate quota and billable units are separate. Use the project's Cloud Console to check effective quota.",
+      "source": "https://docs.cloud.google.com/natural-language/quotas"
+    },
+    "google-ads": {
+      "name": "Google Ads Keyword Planner",
+      "published_limits": [
+        {"scope": "customer", "window": "minute", "unit": "requests to a limited Keyword Planning method", "limit": 60}
+      ],
+      "note": "Ideas and historical metrics are rate limited. The separate daily operation budget depends on developer-token access.",
+      "source": "https://developers.google.com/google-ads/api/docs/best-practices/quotas#keyword_planning_service"
+    },
+    "indexing": {
+      "name": "Google Indexing API",
+      "published_limits": [
+        {"scope": "project", "window": "day", "unit": "publish requests", "limit": 200, "default": true},
+        {"scope": "project", "window": "minute", "unit": "metadata requests", "limit": 180, "default": true},
+        {"scope": "project", "window": "minute", "unit": "requests across all endpoints", "limit": 380, "default": true}
+      ],
+      "note": "Publishing includes approved URL updates and deletions. In ChatGPT Blog it is a separate operator action.",
+      "source": "https://developers.google.com/search/apis/indexing-api/v3/quota-pricing"
+    },
+    "gemini-notebook": {
+      "name": "Gemini Notebook for business metadata",
+      "published_limits": [],
+      "note": "Check the Discovery Engine project's quota and Gemini Notebook for business entitlement. Notebook content limits are separate from metadata request rates.",
+      "source": "https://docs.cloud.google.com/gemini/enterprise/docs/quotas-and-pay-as-you-go-usage"
+    },
+    "gemini-media": {
+      "name": "Gemini image and narration",
+      "published_limits": [],
+      "note": "Active project and model limits depend on tier. Check Google AI Studio before approving a paid render.",
+      "source": "https://aistudio.google.com/docs/rate-limits",
+      "quota_console": "https://aistudio.google.com/rate-limit"
+    }
+  }
+}

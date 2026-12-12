@@ -1,0 +1,10 @@
+name: ChatGPT Blog feature request
+description: Propose a new editorial workflow or integration.
+body:
+  - type: textarea
+    id: workflow
+    attributes:
+      label: Intended workflow
+      description: Describe the input, desired result, and where you would use it.
+    validations:
+      required: true

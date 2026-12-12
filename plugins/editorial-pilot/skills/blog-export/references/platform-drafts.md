@@ -1,0 +1,32 @@
+# Offline platform draft formats
+
+Send the connected formatter `platform` and `draft` containing `slug`, `title`, and Markdown `body` without frontmatter. Optional fields include description, author, ISO publication and modification dates (`published`, `modified`), canonical URL, locale, tags, categories, hero path and hero alt text. Returned editorial metadata preserves supplied values for destination-specific mapping.
+
+A downloadable export contains the exact UTF-8 platform file and `draft-export.json` with its SHA-256, editorial metadata and review notes. The file must fit within 2 MiB. A matching idempotency key and request recover the same export until it is deleted or expires. The job lasts up to 30 minutes, and its signed download URL lasts at most two minutes.
+
+To export an attached draft, send `platform`, `markdown_file`, and the approved `metadata` object containing the same fields as `draft` except for `body`. The server reads UTF-8 Markdown up to 256 KiB and records the original attachment's SHA-256. Supply `expected_source_sha256` when the export must match a known revision. The formatter uses the approved metadata. If the Markdown has a YAML header, the ZIP preserves it as `source-frontmatter.yaml` for comparison. A refreshed download URL can replay the same job when the host file ID, approved metadata and expected digest remain the same.
+
+For localized exports, pass a `translation_group` with `group_id`, `source_locale`, `variants` and an optional `default_url`. Reuse the same group for every locale. Each exported variant needs a destination URL. Its canonical defaults to that URL, and supplying a conflicting canonical blocks export. Variants awaiting URLs stay out of the `hreflang` map. Static HTML includes the canonical and alternate links in its head. Markdown and static-site generator frontmatter also carry the map, which the site template can render into head tags. CMS exports retain the map in `editorial_metadata` for the destination's localization settings.
+
+When exporting a target-language draft, supply `translation_source_sha256` if you have the approved SHA-256 of the complete original-language Markdown file. Markdown and MDX exports place that value in `sourceHash` and compute `translationHash` over the emitted body after the frontmatter delimiter. The review metadata includes the translation group and recorded hashes. HTML and CMS review metadata retain the source hash. For a translated attachment, `expected_source_sha256` still checks the uploaded translation bytes. Use both exported Markdown files with the locale coverage audit to compare revisions.
+
+Use `draft.json_ld` to pass supplied structured data as JSON text containing an object or array of objects. The formatter checks the JSON syntax. Static HTML puts it in a JSON-LD data block in the head. Frontmatter and `editorial_metadata` carry the encoded data for templates and CMS settings. Review the structured fields against the visible article and destination's schema rules. [Embedding JSON-LD in HTML](https://www.w3.org/TR/json-ld11/#embedding-json-ld-in-html-documents)
+
+| Target | Artifact and review |
+|---|---|
+| Markdown | YAML-frontmatter Markdown. Use it to preserve the source body and portable metadata. |
+| Next.js | Plain Markdown in an MDX file with a YAML header. Use a frontmatter-aware MDX pipeline and keep the file in a content directory. Filter `draft: true` out of production static route generation. [Next.js MDX](https://nextjs.org/docs/app/guides/mdx) |
+| Astro | Markdown using a `pubDate` and `updatedDate` convention. Load it through a content collection. Match the site's schema and filter `draft: true` from production routes. [Astro content collections](https://docs.astro.build/en/guides/content-collections/) |
+| Hugo | Markdown with YAML frontmatter and draft enabled. Localized variants share a native `translationKey`. Place each file in its configured language directory or give it the site's language suffix. Confirm taxonomy and image settings in the destination theme. [Hugo front matter](https://gohugo.io/content-management/front-matter/) [Multilingual content](https://gohugo.io/content-management/multilingual/#bypassing-default-linking) |
+| Jekyll | Markdown ready for the site's `_drafts` folder. Use `jekyll build --drafts` for local preview and check author and other frontmatter fields against the layout. [Jekyll posts and drafts](https://jekyllrb.com/docs/posts/#drafts) |
+| Eleventy | Markdown with permalink output and collection inclusion disabled. Review the data cascade and desired template conventions before import. [Eleventy template data](https://www.11ty.dev/docs/data-configuration/) |
+| Gatsby | Plain Markdown in an MDX file with frontmatter. Source it from a content directory and create production pages only for entries without `draft: true`. [Gatsby MDX](https://www.gatsbyjs.com/docs/how-to/routing/mdx/) |
+| WordPress | Send the JSON body to `POST /wp-json/wp/v2/posts` with authorized editor access. The payload sets draft status. Review taxonomy IDs, featured media and SEO settings separately. [WordPress Posts API](https://developer.wordpress.org/rest-api/reference/posts/) |
+| Ghost | Send the draft JSON to `POST /ghost/api/admin/posts/?source=html` with authorized editor access. Review the converted draft in Ghost before publishing. The local import preserved the link target and rendered the root-relative link against the Ghost site URL. [Ghost create-post fields](https://docs.ghost.org/admin-api/posts/creating-a-post) |
+| Static HTML | Standalone semantic HTML document with a noindex directive for preview. Check styles, link resolution, asset placement and structured-data accuracy. |
+
+MDX presets accept plain Markdown, with JSX, braces and module statements excluded. The HTML outputs use the repository's sanitized Markdown renderer. Keep the Markdown original for anything requiring project-specific components, rich cards or exact preservation of inline HTML. Payload fixtures validate local field mappings and HTML parsing. Importing to a destination and building a site require separate checks in that project.
+
+## Acceptance sample
+
+Submit an article with a title, known date, one link and a hero path. Export Astro and WordPress drafts. The Astro artifact uses `pubDate` and retains the Markdown body. The WordPress JSON uses draft status and retains the link in rendered HTML. Unmapped hero data remains in editorial metadata.

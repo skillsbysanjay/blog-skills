@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=83,<85", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "chatgpt-blog"
+version = "@EDITORIAL_VERSION@"
+description = "Editorial skills and verified blog delivery for ChatGPT"
+readme = "README.md"
+requires-python = ">=3.11.5"
+license = "MIT"
+license-files = ["LICENSE", "NOTICE"]
+dynamic = ["dependencies"]
+
+[project.optional-dependencies]
+test = ["pytest>=8,<10", "jsonschema==4.26.0"]
+
+[project.scripts]
+chatgpt-blog-delivery = "server.mcp_delivery:main"
+
+[tool.setuptools]
+include-package-data = false
+packages = [
+    "server",
+    "scripts",
+    "data",
+    "skills",
+    "skills.blog-chart.scripts",
+    "skills.blog-audio.scripts",
+    "plugins",
+]
+
+[tool.setuptools.dynamic]
+dependencies = {file = ["server/requirements.txt"]}
+
+[tool.setuptools.package-data]
+data = ["language-profiles.json", "nltk_data/corpora/cmudict/README", "nltk_data/corpora/cmudict/cmudict"]
+skills = ["blog/references/quality-scoring.md"]
+plugins = ["editorial-pilot/skills/blog-analytics/references/google-quotas.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["server/tests", "tests"]

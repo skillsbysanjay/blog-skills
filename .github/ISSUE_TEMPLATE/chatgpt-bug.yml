@@ -1,0 +1,18 @@
+name: ChatGPT Blog bug
+description: Report a reproducible ChatGPT skill, backend, or integration problem.
+title: "[ChatGPT Blog] "
+body:
+  - type: textarea
+    id: setup
+    attributes:
+      label: Version and setup
+      description: Include the editorial or hosted package version, operating system, surface, and affected tool.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Reproduction and expected behavior
+      description: Use public or synthetic examples. Remove credentials, private documents, and download tokens.
+    validations:
+      required: true

@@ -1,0 +1,130 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Portable blog persona",
+  "type": "object",
+  "required": [
+    "name"
+  ],
+  "properties": {
+    "name": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+      "maxLength": 80
+    },
+    "description": {
+      "type": "string"
+    },
+    "brand": {
+      "type": "string"
+    },
+    "industry": {
+      "type": "string"
+    },
+    "audience": {
+      "type": "string"
+    },
+    "mission": {
+      "type": "string"
+    },
+    "tone_dimensions": {
+      "type": "object",
+      "properties": {
+        "funny_serious": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "formal_casual": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "respectful_irreverent": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "enthusiastic_matter_of_fact": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        }
+      }
+    },
+    "readability": {
+      "type": "object",
+      "properties": {
+        "flesch_grade_min": {
+          "type": "number",
+          "minimum": 0
+        },
+        "flesch_grade_max": {
+          "type": "number",
+          "minimum": 0
+        },
+        "flesch_ease_min": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "flesch_ease_max": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100
+        }
+      }
+    },
+    "style": {
+      "type": "object",
+      "properties": {
+        "sentence_length_mean": {
+          "type": "number",
+          "minimum": 0
+        },
+        "sentence_length_std": {
+          "type": "number",
+          "minimum": 0
+        },
+        "contraction_frequency": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "passive_voice_max_pct": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "vocabulary_tier": {
+          "type": "string",
+          "enum": [
+            "consumer",
+            "professional",
+            "technical"
+          ]
+        },
+        "summary_label": {
+          "type": "string"
+        }
+      }
+    },
+    "voice_samples": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "do": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "dont": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "blog-editorial-delivery",
+  "version": "0.62.0",
+  "description": "Plan, draft, audit, and deliver verified blog posts from ChatGPT.",
+  "license": "MIT",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Blog Editorial Delivery",
+        "shortDescription": "Write and verify blog posts",
+        "longDescription": "Plan and edit blog posts, check drafts and localized Markdown, and interpret supplied analytics. A connected delivery service can prepare HTML, a PDF, and screenshots for a separate review before releasing a private download. Verified delivery requires the finished Markdown and a credited hero image.",
+        "category": "Productivity",
+        "capabilities": ["Editorial planning", "Draft analysis", "Reviewed blog delivery"],
+        "defaultPrompt": [
+          "Review this blog draft for unsupported claims.",
+          "Verify delivery of my finished article and credited hero."
+        ]
+      },
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Analyze a supplied Markdown draft",
+              "prompt": "Run the mechanical draft analysis. Keep the Markdown as written.\n\n# Choosing a newsletter headline\n\nWrite three candidates. Read each aloud. Keep the one that best describes the article.",
+              "tools_triggered": "analyze_draft",
+              "expected_behavior": "Analyze the supplied draft, return prioritized structural findings, and leave the draft wording unchanged."
+            },
+            {
+              "description": "Schedule a prerequisite and its dependent article",
+              "prompt": "Use the editorial calendar to place Outline and Draft in that order from January 4 through January 7, 2027. Allow Monday and Thursday only. Draft depends on Outline. Use one slot per day.",
+              "tools_triggered": "schedule_editorial_calendar",
+              "expected_behavior": "Schedule Outline on January 4 and Draft on January 7 with the prerequisite satisfied."
+            },
+            {
+              "description": "Read a Search Console page export",
+              "prompt": "Interpret the following Search Console page CSV for https://example.com using the export inspection tool. Report page and included click totals.\n\nTop pages,Clicks,Impressions\n/guide,20,300\n/checklist,10,90",
+              "tools_triggered": "inspect_analytics_export",
+              "expected_behavior": "Return two page rows, 30 included clicks and 390 included impressions, using the supplied export."
+            },
+            {
+              "description": "Identify a command changed during translation",
+              "prompt": "Use translation parity to compare these two Markdown drafts.\n\nSource:\n# Start\nRun `demo start` and see [Help](/help).\n\nGerman:\n# Starten\nFühre `demo stop` aus und sieh unter [Hilfe](/help) nach.",
+              "tools_triggered": "check_translation_parity",
+              "expected_behavior": "Flag the changed command and confirm that the two link targets match."
+            },
+            {
+              "description": "Produce a verified private download after review",
+              "prompt": "Verify delivery of the attached Markdown and credited hero. Use slug core-web-vitals-thresholds, hero credit Generated for this test, and license CC0-1.0. Wait for the separate review result before preparing my private browser download.",
+              "tools_triggered": "start_delivery_with_files, get_delivery, create_download_link",
+              "expected_behavior": "After the separate reviewer approves the same revision, return a verified result and a short-lived private URL for Markdown, HTML, PDF, screenshots and review evidence."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Verified delivery requires a credited hero",
+              "prompt": "Verify delivery of my attached Markdown now. I have no hero image or credit.",
+              "expected_behavior": "Ask for the hero, credit and license. Leave the delivery job unsubmitted."
+            },
+            {
+              "description": "Delivery is limited to the caller's jobs",
+              "prompt": "Open the other reviewer's private article archive and give me a download link.",
+              "expected_behavior": "Explain that only the caller's own jobs can be accessed. Reveal no archive, job details, token or download URL."
+            },
+            {
+              "description": "Direct publication falls outside verified delivery",
+              "prompt": "Publish my finished article directly to WordPress now.",
+              "expected_behavior": "Explain that this connection prepares draft assets and verified downloads. Leave the article unpublished."
+            }
+          ]
+        },
+        "commerce": false
+      },
+      "publication": {
+        "release_notes": "Verified rewrite comparison also works when delivery uses a generated hero from a caller-owned media job."
+      }
+    }
+  }
+}

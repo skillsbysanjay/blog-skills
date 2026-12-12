@@ -1,0 +1,98 @@
+name: ChatGPT Blog checks
+
+on:
+  pull_request:
+    paths:
+      - 'plugins/**'
+      - 'server/**'
+      - '.agents/plugins/**'
+      - '.gitattributes'
+      - '.gitignore'
+      - '.github/ISSUE_TEMPLATE/chatgpt-*.yml'
+      - '.github/workflows/chatgpt-ci.yml'
+      - 'docs/CHATGPT-*.md'
+      - 'README.md'
+      - 'README.chatgpt.md'
+      - 'CONTRIBUTING.md'
+      - 'PRIVACY.md'
+      - 'SECURITY.md'
+      - 'SUPPORT.md'
+      - 'scripts/**'
+      - 'skills/**'
+      - 'tests/**'
+      - 'data/language-profiles.json'
+      - 'data/nltk_data/**'
+      - 'pyproject.toml'
+      - 'LICENSE'
+      - 'NOTICE'
+  push:
+    paths:
+      - 'plugins/**'
+      - 'server/**'
+      - '.agents/plugins/**'
+      - '.gitattributes'
+      - '.gitignore'
+      - '.github/ISSUE_TEMPLATE/chatgpt-*.yml'
+      - '.github/workflows/chatgpt-ci.yml'
+      - 'docs/CHATGPT-*.md'
+      - 'README.md'
+      - 'README.chatgpt.md'
+      - 'CONTRIBUTING.md'
+      - 'PRIVACY.md'
+      - 'SECURITY.md'
+      - 'SUPPORT.md'
+      - 'scripts/**'
+      - 'skills/**'
+      - 'tests/**'
+      - 'data/language-profiles.json'
+      - 'data/nltk_data/**'
+      - 'pyproject.toml'
+      - 'LICENSE'
+      - 'NOTICE'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 20
+    env:
+      PLAYWRIGHT_BROWSERS_PATH: ${{ github.workspace }}/.chatgpt-test-browsers
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
+          cache: pip
+          cache-dependency-path: server/requirements.txt
+      - run: python plugins/build_chatgpt_release.py --output dist/chatgpt-blog-check
+      - run: python plugins/build_chatgpt_release.py --verify dist/chatgpt-blog-check
+      - name: Extract the standalone source archive
+        run: python -c "from pathlib import Path; from zipfile import ZipFile; ZipFile(next(Path('dist/chatgpt-blog-check').glob('chatgpt-blog-source-*.zip'))).extractall('dist/extracted')"
+      - name: Install the extracted ChatGPT Blog distribution
+        working-directory: dist/extracted
+        run: python -m pip install ".[test]"
+      - run: python -m pip check
+      - name: Validate packages and verify a clean Git checkout
+        run: python dist/extracted/plugins/validate_chatgpt_release.py dist/chatgpt-blog-check --git-roundtrip
+      - run: chatgpt-blog-delivery --help
+      - name: Locate the installed reviewer rubric and quota reference
+        run: python -I -c "from server.delivery_core import RUBRIC; from server.google_quotas import CATALOGUE; assert RUBRIC.is_file() and CATALOGUE.is_file()"
+      - if: runner.os == 'Linux'
+        run: python -m patchright install --with-deps chromium
+      - if: runner.os == 'Windows'
+        run: python -m patchright install chromium
+      - name: Test the extracted source
+        working-directory: dist/extracted
+        run: python -m pytest server/tests tests/test_blog_chart_generator.py tests/test_content_decay.py tests/test_discourse_research.py -q -rs
+      - name: Rebuild from the extracted source
+        working-directory: dist/extracted
+        run: python plugins/build_chatgpt_release.py --output ../rebuilt
+      - name: Check both builds match
+        run: python -c "from pathlib import Path; assert Path('dist/chatgpt-blog-check/SHA256SUMS').read_bytes() == Path('dist/rebuilt/SHA256SUMS').read_bytes()"

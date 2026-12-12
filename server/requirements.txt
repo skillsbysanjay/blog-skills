@@ -1,0 +1,25 @@
+# Direct delivery dependencies. See docs/CHATGPT-RELEASE.md for the update policy.
+mcp==1.30.0
+anyio==4.16.0
+pydantic==2.14.4
+starlette==1.10.0
+uvicorn==0.56.0
+PyJWT[crypto]==2.15.1
+cryptography==51.0.1
+patchright==1.63.0
+Pillow==13.0.0
+Markdown==3.11.4
+PyYAML==6.0.4
+beautifulsoup4==4.15.0
+defusedxml==0.7.1
+html5lib==1.1
+Protego==0.7.0
+textstat==0.7.13
+nltk==3.10.4
+pycountry==26.2.16
+httpx==0.29.0
+google-auth==2.63.5
+google-auth-oauthlib==1.5.0
+oauthlib==4.0.1
+requests==2.34.2
+pywin32==312; sys_platform == "win32"
